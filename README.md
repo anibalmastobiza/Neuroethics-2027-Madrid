@@ -11,13 +11,15 @@ A rat learns to respond to a cue carried by a human cortical graft. What, if any
 
 ## Giving the talk
 
-Use an extended desktop. Open the deck on the laptop, press **P** and leave the presenter window there. Move the slides to the projector and press **F** in that window. In a video call, share only the slide window. Mirroring the desktop can show your notes to the audience.
+Use an extended desktop. Open the deck on the laptop, press **P** and leave the presenter window there. Move the slides to the projector and press **F** in that window. Return to the presenter window on the laptop. The upcoming action appears below the timer. In a video call, share only the slide window. Mirroring the desktop can show your notes to the audience.
 
 Speaker notes and source links are public. Anyone viewing the HTML can open them. The 16:9 PDF contains just the slides. It shows the findings and review questions together for use in a static presentation.
 
 The timer starts manually. Target times allow 125 words per minute and about 48 seconds for the interactions. Actual timing will depend on the discussion.
 
-- Press **Space** or **Page Down** to advance and **Page Up** to return. You can also swipe or click near either edge.
+- Press **Space** or **Page Down** to show the next change, then advance to the next slide. Press **Page Up** to retrace the steps. The cursor keys, swipes and edge clicks follow the same sequence.
+- On the laptop, **Next** and **Back** control each step. **Next slide** skips the remaining steps. Use **Shift + Page Down** or **Shift + Page Up** to jump by whole slides in either window.
+- The 35 slides contain 15 additional steps. Each change waits for a key or button press. You can use a remote that sends Page Down and Page Up.
 - Press **O** for the slide index, **H** for help and **Esc** to close a panel.
 - Press **Enter** to operate an interaction or **1** to **4** to select an option. The presenter window also controls the slides.
 - Use **Home** or **End** to go to the first or last slide.
