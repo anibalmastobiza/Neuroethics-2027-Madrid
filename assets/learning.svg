@@ -1,0 +1,157 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1120pt" height="296pt" viewBox="0 0 1120 296" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ 
+ <defs>
+  
+ </defs>
+ <g id="learning_figure_1">
+  <g id="learning_patch_1">
+   <path d="M 0 296 
+L 1120 296 
+L 1120 0 
+L 0 0 
+L 0 296 
+z
+" style="fill: none"/>
+  </g>
+  <g id="learning_axes_1">
+   <g id="learning_line2d_1">
+    <path d="M 0 148 
+L 1120 148 
+" clip-path="url(#learning_p138c6a5bba)" style="fill: none; stroke: #d0d5d9; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="learning_text_1">
+    <text style="font-weight: 500; font-size: 29px; font-family: 'Red Hat Text'; text-anchor: start; fill: #191c23" x="0" y="86.002187" transform="rotate(-0 0 86.002187)">Experimental</text>
+   </g>
+   <g id="learning_dot0">
+    <defs>
+     <path id="learning_ma6814936ce" d="M 0 20.493902 
+C 5.435046 20.493902 10.648219 18.334535 14.491377 14.491377 
+C 18.334535 10.648219 20.493902 5.435046 20.493902 0 
+C 20.493902 -5.435046 18.334535 -10.648219 14.491377 -14.491377 
+C 10.648219 -18.334535 5.435046 -20.493902 0 -20.493902 
+C -5.435046 -20.493902 -10.648219 -18.334535 -14.491377 -14.491377 
+C -18.334535 -10.648219 -20.493902 -5.435046 -20.493902 0 
+C -20.493902 5.435046 -18.334535 10.648219 -14.491377 14.491377 
+C -10.648219 18.334535 -5.435046 20.493902 0 20.493902 
+z
+" style="stroke: #00786f; stroke-width: 2.3"/>
+    </defs>
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_ma6814936ce" x="270" y="78" style="fill: #00786f; stroke: #00786f; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot1">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_ma6814936ce" x="340" y="78" style="fill: #00786f; stroke: #00786f; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot2">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_ma6814936ce" x="410" y="78" style="fill: #00786f; stroke: #00786f; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot3">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_ma6814936ce" x="480" y="78" style="fill: #00786f; stroke: #00786f; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot4">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_ma6814936ce" x="550" y="78" style="fill: #00786f; stroke: #00786f; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot5">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_ma6814936ce" x="620" y="78" style="fill: #00786f; stroke: #00786f; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot6">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_ma6814936ce" x="690" y="78" style="fill: #00786f; stroke: #00786f; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot7">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_ma6814936ce" x="760" y="78" style="fill: #00786f; stroke: #00786f; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot8">
+    <defs>
+     <path id="learning_m73c1145c81" d="M 0 20.493902 
+C 5.435046 20.493902 10.648219 18.334535 14.491377 14.491377 
+C 18.334535 10.648219 20.493902 5.435046 20.493902 0 
+C 20.493902 -5.435046 18.334535 -10.648219 14.491377 -14.491377 
+C 10.648219 -18.334535 5.435046 -20.493902 0 -20.493902 
+C -5.435046 -20.493902 -10.648219 -18.334535 -14.491377 -14.491377 
+C -18.334535 -10.648219 -20.493902 -5.435046 -20.493902 0 
+C -20.493902 5.435046 -18.334535 10.648219 -14.491377 14.491377 
+C -10.648219 18.334535 -5.435046 20.493902 0 20.493902 
+z
+" style="stroke: #a7b3b9; stroke-width: 2.3"/>
+    </defs>
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_m73c1145c81" x="830" y="78" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_text_2">
+    <text style="font-weight: 700; font-size: 66px; font-family: 'Red Hat Text'; text-anchor: end; fill: #006e67" x="1120" y="93.211875" transform="rotate(-0 1120 93.211875)">89%</text>
+   </g>
+   <g id="learning_text_3">
+    <text style="font-weight: 500; font-size: 29px; font-family: 'Red Hat Text'; text-anchor: start; fill: #191c23" x="0" y="226.002187" transform="rotate(-0 0 226.002187)">Control</text>
+   </g>
+   <g id="learning_dot9">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_m73c1145c81" x="270" y="218" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot10">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_m73c1145c81" x="340" y="218" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot11">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_m73c1145c81" x="410" y="218" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot12">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_m73c1145c81" x="480" y="218" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot13">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_m73c1145c81" x="550" y="218" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot14">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_m73c1145c81" x="620" y="218" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot15">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_m73c1145c81" x="690" y="218" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot16">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_m73c1145c81" x="760" y="218" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_dot17">
+    <g clip-path="url(#learning_p138c6a5bba)">
+     <use xlink:href="#learning_m73c1145c81" x="830" y="218" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.3"/>
+    </g>
+   </g>
+   <g id="learning_text_4">
+    <text style="font-weight: 700; font-size: 66px; font-family: 'Red Hat Text'; text-anchor: end; fill: #34434b" x="1120" y="233.211875" transform="rotate(-0 1120 233.211875)">0%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="learning_p138c6a5bba">
+   <rect x="0" y="0" width="1120" height="296"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,113 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1120pt" height="308pt" viewBox="0 0 1120 308" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ 
+ <defs>
+  
+ </defs>
+ <g id="response_figure_1">
+  <g id="response_patch_1">
+   <path d="M 0 308 
+L 1120 308 
+L 1120 0 
+L 0 0 
+L 0 308 
+z
+" style="fill: none"/>
+  </g>
+  <g id="response_axes_1">
+   <g id="response_spot0">
+    <defs>
+     <path id="response_mf1d036f2cb" d="M 0 25.04995 
+C 6.643324 25.04995 13.01545 22.410529 17.71299 17.71299 
+C 22.410529 13.01545 25.04995 6.643324 25.04995 0 
+C 25.04995 -6.643324 22.410529 -13.01545 17.71299 -17.71299 
+C 13.01545 -22.410529 6.643324 -25.04995 0 -25.04995 
+C -6.643324 -25.04995 -13.01545 -22.410529 -17.71299 -17.71299 
+C -22.410529 -13.01545 -25.04995 -6.643324 -25.04995 0 
+C -25.04995 6.643324 -22.410529 13.01545 -17.71299 17.71299 
+C -13.01545 22.410529 -6.643324 25.04995 0 25.04995 
+z
+" style="stroke: #00786f; stroke-width: 2.2"/>
+    </defs>
+    <g clip-path="url(#response_pdfca7ae1f2)">
+     <use xlink:href="#response_mf1d036f2cb" x="360" y="116" style="fill: #00786f; stroke: #00786f; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="response_spot1">
+    <defs>
+     <path id="response_mb17a2c8893" d="M 0 25.04995 
+C 6.643324 25.04995 13.01545 22.410529 17.71299 17.71299 
+C 22.410529 13.01545 25.04995 6.643324 25.04995 0 
+C 25.04995 -6.643324 22.410529 -13.01545 17.71299 -17.71299 
+C 13.01545 -22.410529 6.643324 -25.04995 0 -25.04995 
+C -6.643324 -25.04995 -13.01545 -22.410529 -17.71299 -17.71299 
+C -22.410529 -13.01545 -25.04995 -6.643324 -25.04995 0 
+C -25.04995 6.643324 -22.410529 13.01545 -17.71299 17.71299 
+C -13.01545 22.410529 -6.643324 25.04995 0 25.04995 
+z
+" style="stroke: #a7b3b9; stroke-width: 2.2"/>
+    </defs>
+    <g clip-path="url(#response_pdfca7ae1f2)">
+     <use xlink:href="#response_mb17a2c8893" x="575" y="116" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="response_spot2">
+    <g clip-path="url(#response_pdfca7ae1f2)">
+     <use xlink:href="#response_mb17a2c8893" x="790" y="116" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="response_spot3">
+    <g clip-path="url(#response_pdfca7ae1f2)">
+     <use xlink:href="#response_mb17a2c8893" x="1005" y="116" style="fill: #ffffff; stroke: #a7b3b9; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="response_spot4">
+    <g clip-path="url(#response_pdfca7ae1f2)">
+     <use xlink:href="#response_mf1d036f2cb" x="360" y="238" style="fill: #00786f; stroke: #00786f; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="response_spot5">
+    <g clip-path="url(#response_pdfca7ae1f2)">
+     <use xlink:href="#response_mf1d036f2cb" x="575" y="238" style="fill: #00786f; stroke: #00786f; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="response_spot6">
+    <g clip-path="url(#response_pdfca7ae1f2)">
+     <use xlink:href="#response_mf1d036f2cb" x="790" y="238" style="fill: #00786f; stroke: #00786f; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="response_spot7">
+    <g clip-path="url(#response_pdfca7ae1f2)">
+     <use xlink:href="#response_mf1d036f2cb" x="1005" y="238" style="fill: #00786f; stroke: #00786f; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="response_line2d_1">
+    <path d="M 0 177 
+L 1120 177 
+" clip-path="url(#response_pdfca7ae1f2)" style="fill: none; stroke: #d0d5d9; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="response_text_1">
+    <text style="font-weight: 500; font-size: 23px; font-family: 'Red Hat Text'; text-anchor: middle; fill: #37444d" x="360" y="39.346563" transform="rotate(-0 360 39.346563)">Sensory ganglia</text>
+   </g>
+   <g id="response_text_2">
+    <text style="font-weight: 500; font-size: 23px; font-family: 'Red Hat Text'; text-anchor: middle; fill: #37444d" x="575" y="39.346563" transform="rotate(-0 575 39.346563)">Spinal cord</text>
+   </g>
+   <g id="response_text_3">
+    <text style="font-weight: 500; font-size: 23px; font-family: 'Red Hat Text'; text-anchor: middle; fill: #37444d" x="790" y="39.346563" transform="rotate(-0 790 39.346563)">Thalamus</text>
+   </g>
+   <g id="response_text_4">
+    <text style="font-weight: 500; font-size: 23px; font-family: 'Red Hat Text'; text-anchor: middle; fill: #37444d" x="1005" y="39.346563" transform="rotate(-0 1005 39.346563)">Cortex</text>
+   </g>
+   <g id="response_text_5">
+    <text style="font-weight: 500; font-size: 25px; font-family: 'Red Hat Text'; text-anchor: start; fill: #151820" x="0" y="122.898438" transform="rotate(-0 0 122.898438)">Separate tissues</text>
+   </g>
+   <g id="response_text_6">
+    <text style="font-weight: 500; font-size: 25px; font-family: 'Red Hat Text'; text-anchor: start; fill: #151820" x="0" y="244.898438" transform="rotate(-0 0 244.898438)">Assembloid</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="response_pdfca7ae1f2">
+   <rect x="0" y="0" width="1120" height="308"/>
+  </clipPath>
+ </defs>
+</svg>
